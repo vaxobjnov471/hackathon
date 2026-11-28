@@ -1,0 +1,17 @@
+{
+  "name": "hakaton-ai-test-generator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "O'zbekcha AI Test Generator & Smart Tutor (Fullstack: React + Express)",
+  "scripts": {
+    "install:all": "npm --prefix backend1 install && npm --prefix frond-end install",
+    "build": "npm --prefix frond-end run build",
+    "start": "npm --prefix backend1 start",
+    "dev": "concurrently -n backend,frontend -c blue,green \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "npm --prefix backend1 run dev",
+    "dev:frontend": "npm --prefix frond-end run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
